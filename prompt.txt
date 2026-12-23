@@ -1,3 +1,4 @@
+PART-A
 1
 Prompt : 
 I run an e-commerce business and receive many customer queries related to orders, deliveries, payments, refunds, cancellations, product defects, returns, and accounts. Your task is to classify each customer query into exactly one of the following categories:
